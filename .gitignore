@@ -2,3 +2,8 @@ node_modules/
 playwright-report/
 test-results/
 .env
+android-report/
+android/apps/*.apk
+alttester/.venv/
+__pycache__/
+.pytest_cache/
